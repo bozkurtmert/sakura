@@ -2,6 +2,8 @@
 
 A single-file, zero-dependency WebGL procedural 3D cherry blossom (*sakura*) bough rendered with point clouds, fine edge wisps, horizontal silk connection lines, and GPU-animated falling petals (*hanafubuki*).
 
+**[Live Demo](https://bozkurtmert.github.io/sakura/)**
+
 ![Sakura Point-Lines Preview](./preview.gif)
 
 ## Usage
